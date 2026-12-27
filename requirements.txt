@@ -1,16 +1,4 @@
-numpy
-pandas
-matplotlib
-rasterio
-geopandas
-shapely
-streamlit
-folium
-streamlit-folium
-jupyter
-seaborn
-scikit-learn
-earthengine-apiaffine==3.0.1
+affine==3.0.1
 altair==6.4.0
 anyio==4.16.0
 argon2-cffi==25.1.0
