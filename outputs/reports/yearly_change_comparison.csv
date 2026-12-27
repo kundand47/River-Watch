@@ -1,0 +1,4 @@
+year,water_area_ha,bare_ground_area_ha,water_transition_gain_ha,water_transition_loss_ha,bare_ground_transition_gain_ha,bare_ground_transition_loss_ha,water_net_change_ha,water_net_gain_ha,water_net_loss_ha,water_change_percent,bare_ground_net_change_ha,bare_ground_net_gain_ha,bare_ground_net_loss_ha,bare_ground_change_percent
+2020,456.24,10365.05,,,,,,,,,,,,
+2022,196.64,12160.84,,,,,-259.6,0.0,259.6,-56.89987725758373,1795.7900000000009,1795.7900000000009,-0.0,17.325434995489662
+2024,225.44,10601.83,,,,,28.80000000000001,28.80000000000001,-0.0,14.646053702196916,-1559.0100000000002,0.0,1559.0100000000002,-12.819920334450583

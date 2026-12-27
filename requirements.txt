@@ -8,3 +8,6 @@ streamlit
 folium
 streamlit-folium
 jupyter
+seaborn
+scikit-learn
+earthengine-api

@@ -1,8 +1,12 @@
 .venv/
+.vscode/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-data/raw/
-data/processed/
-outputs/
 .env
+
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/candidate_locations.csv
+!data/raw/candidate_polygons.geojson
+!data/raw/yearly_satellite_results.csv
